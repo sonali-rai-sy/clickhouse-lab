@@ -12,6 +12,7 @@ The setup includes:
 - Distributed table for cluster-wide querying
 - Synthetic log ingestion (~1 million rows)
 - Failover and recovery testing
+- Also all testing result are stored under scripts/logs folder
 
 ---
 
