@@ -112,7 +112,7 @@ Slow queries were analyzed using:
 - `EXPLAIN`
 - `system.parts`
 
-A `tokenbf_v1` skipping index was added to improve text-search performance.
+
 
 ---
 
@@ -150,4 +150,4 @@ The replica synchronized automatically through the replication queue.
 - Ingestion script
 - Query optimization examples
 - Replication and failover validation
-- Logs and screenshots
+- Logs are under logs folder along with folder name part1 part2 like that
