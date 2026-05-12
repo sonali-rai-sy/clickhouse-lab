@@ -1,5 +1,5 @@
 -- ──────────────────────────────────────────
--- Q1: Error counts per service
+---Error counts per service
 -- ──────────────────────────────────────────
 SELECT
     service_name,
@@ -14,7 +14,7 @@ GROUP BY service_name
 ORDER BY errors DESC;
 
 -- ──────────────────────────────────────────
--- Q2: Traffic per host (top 10)
+-- Traffic per host (top 10)
 -- ──────────────────────────────────────────
 SELECT
     host,
@@ -29,7 +29,7 @@ ORDER BY requests DESC
 LIMIT 10;
 
 -- ──────────────────────────────────────────
--- Q3: Logs over time — per-hour histogram
+--  Logs over time — per-hour histogram
 -- ──────────────────────────────────────────
 SELECT
     toStartOfHour(timestamp)        AS hour,
@@ -43,10 +43,10 @@ GROUP BY hour, service_name
 ORDER BY hour ASC, log_count DESC;
 
 -- ──────────────────────────────────────────
--- Q4: SLOW QUERY (intentional — for demo)
+-- SLOW QUERY (intentional — for demo)
 -- Forces full table scan, no partition filter
 -- ──────────────────────────────────────────
 SELECT service_name, message, host
 FROM logs_db.logs
-ORDER BY message          -- no index on message!
+ORDER BY message         
 LIMIT 1000;
