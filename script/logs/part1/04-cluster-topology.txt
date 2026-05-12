@@ -1,0 +1,3 @@
+logs_cluster	1	1	clickhouse-01	9000
+logs_cluster	1	2	clickhouse-02	9000
+logs_cluster	2	1	clickhouse-03	9000

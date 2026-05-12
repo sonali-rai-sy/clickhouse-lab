@@ -1,0 +1,4 @@
+NAME            IMAGE                               COMMAND                  SERVICE         CREATED        STATUS          PORTS
+clickhouse-01   clickhouse/clickhouse-server:24.3   "/entrypoint.sh"         clickhouse-01   10 hours ago   Up 24 minutes   0.0.0.0:8123->8123/tcp, [::]:8123->8123/tcp, 0.0.0.0:9000->9000/tcp, [::]:9000->9000/tcp
+clickhouse-03   clickhouse/clickhouse-server:24.3   "/entrypoint.sh"         clickhouse-03   10 hours ago   Up 24 minutes   0.0.0.0:8125->8123/tcp, [::]:8125->8123/tcp, 0.0.0.0:9002->9000/tcp, [::]:9002->9000/tcp
+zookeeper       zookeeper:3.8                       "/docker-entrypoint.…"   zookeeper       10 hours ago   Up 42 minutes   0.0.0.0:2181->2181/tcp, [::]:2181->2181/tcp

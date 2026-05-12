@@ -1,0 +1,3 @@
+sessions		/clickhouse
+tables		/clickhouse
+task_queue		/clickhouse

@@ -1,0 +1,33 @@
+<clickhouse>
+  <zookeeper>
+    <node>
+      <host>zookeeper</host>
+      <port>2181</port>
+    </node>
+  </zookeeper>
+
+  <remote_servers>
+    <logs_cluster>
+      <!-- Shard 1: node1 + node2 as replicas -->
+      <shard>
+        <replica>
+          <host>clickhouse-01</host>
+          <port>9000</port>
+        </replica>
+        <replica>
+          <host>clickhouse-02</host>
+          <port>9000</port>
+        </replica>
+      </shard>
+      <!-- Shard 2: node3 (single replica, extendable) -->
+      <shard>
+        <replica>
+          <host>clickhouse-03</host>
+          <port>9000</port>
+        </replica>
+      </shard>
+    </logs_cluster>
+  </remote_servers>
+
+  <macros/>  <!-- overridden per node -->
+</clickhouse>

@@ -1,0 +1,4 @@
+caa0d1fe-4290-4251-8307-529aad9dcdb0	52	499691	8591245	SELECT service_name, message, host\n           FROM logs_db.logs\n           ORDER BY message\n           LIMIT 1000
+11e0a20e-78fc-4e4c-987c-2d0b77252587	29	73	23600	SELECT query_id, query, read_rows, read_bytes, memory_usage, event_time, query_duration_ms FROM system.query_log WHERE type = \'QueryFinish\' AND query LIKE \'%ORDER BY message%\' ORDER BY query_duration_ms DESC LIMIT 5
+d148050e-b7c6-4fcf-848a-d37f0a0e3928	5	10	27272	EXPLAIN indexes = 1 SELECT service_name, message, host FROM logs_db.logs ORDER BY message LIMIT 1000
+3000bc22-f68f-4a80-98cb-54856aac233c	4	10	28504	EXPLAIN indexes = 1\n           SELECT service_name, message, host\n           FROM logs_db.logs\n           ORDER BY message\n           LIMIT 1000
